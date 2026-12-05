@@ -35,11 +35,11 @@ A small plumbing business was managing appointments, job reports, receipts and c
 
 ## Screenshots
 
-> _Screenshots use demo data._
+> _Screens from the production app. Customer details and the client's branding are hidden; the home screen shows demo data._
 
-| Home | Job report | PDF report |
-|------|------------|------------|
-| ![Home](screenshots/home.png) | ![Job](screenshots/job.png) | ![PDF](screenshots/pdf.png) |
+| Home | New job (WhatsApp paste) | Weekly schedule | Job details |
+|------|--------------------------|-----------------|-------------|
+| <img src="home.png" width="200"> | <img src="new-job.png" width="200"> | <img src="week.png" width="200"> | <img src="job.png" width="200"> |
 
 ## Architecture
 
